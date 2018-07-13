@@ -1,5 +1,7 @@
 # CanProbe Wiki
-CanProbe is an open software for scanning CAN Bus.
+CanProbe is an open arduino software for scanning CAN Bus.
+
+https://github.com/purien/CanProbe/blob/master/can_03_public.ino
 
 The low cost can probe (about 30$) comprises the following components:
 - An Arduino Mega2560;
