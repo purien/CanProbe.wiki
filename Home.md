@@ -86,7 +86,7 @@ FF: All data bits are taken into account
 
 This command sends a CAN packet.
 
-#iso
+# iso
 - iso CanIdReq CanIdResp Len Data CrlF
 
 This command sends an ISO-TP packet (in Iddle mode only), and waits for the response.
